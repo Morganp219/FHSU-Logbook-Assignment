@@ -5,7 +5,7 @@ services:
     working_dir: /app
     command: sh -c "npm ci && npm start -- --host 0.0.0.0"
     volumes:
-      - ./DroneLogbook:/app
+      - ./logbook-frontend:/app
       - drone_logbook_node_modules:/app/node_modules
     ports:
       - "4200:4200"
